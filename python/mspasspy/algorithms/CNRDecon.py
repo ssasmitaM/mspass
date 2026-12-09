@@ -593,6 +593,7 @@ def CNRArrayDecon(
     use_wavelet_bandwidth=True,
     bandwidth_subdocument_key=None,
     bandwidth_keys=["low_f_band_edge", "high_f_band_edge"],
+    QCdata_key="CNRFDecon_properties",                        #sasmita,12/9/26
     return_wavelet=False,
     handles_ensembles=True,
     **kwargs,
@@ -879,6 +880,19 @@ def CNRArrayDecon(
                         raise
                     ensout.member[i].elog.log_error(err)
                     ensout.member[i].kill()
+        #####sasmita,10/28/26########
+        QCmd = engine.QCMetrics()
+        # convert to a dict for posting
+        QCmd = dict(QCmd)
+        QCmd["algorithm"] = alg
+        # this is not currently computed in the C++ operator
+        # but is a critical metric that is easily computed with numpy
+        # note RFdeconProcessor has this same algorithm which is
+        # a maintenance issue to assure they are consistent
+        pe = prediction_error(engine, w)
+        QCmd["prediction_error"] = pe
+        d[QCdata_key] = QCmd
+        #####sasmita,10/28/26########
     if return_wavelet:
         retval = []
         retval.append(ensout)
