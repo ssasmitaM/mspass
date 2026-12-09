@@ -593,7 +593,7 @@ def CNRArrayDecon(
     use_wavelet_bandwidth=True,
     bandwidth_subdocument_key=None,
     bandwidth_keys=["low_f_band_edge", "high_f_band_edge"],
-    QCdata_key="CNRFDecon_properties",                        #sasmita,12/9/26
+    QCdata_key="CNRFDecon_properties",  # sasmita,12/9/26
     return_wavelet=False,
     handles_ensembles=True,
     **kwargs,
