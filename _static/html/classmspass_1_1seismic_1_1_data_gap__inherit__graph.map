@@ -1,0 +1,7 @@
+<map id="mspass::seismic::DataGap" name="mspass::seismic::DataGap">
+<area shape="rect" id="Node000001" title="Container defining invalid time spans for gappy seismic data." alt="" coords="136,5,331,33"/>
+<area shape="rect" id="Node000002" href="$classmspass_1_1seismic_1_1_seismogram_w_gaps.html" title="Three&#45;component Seismogram with explicit data&#45;gap tracking." alt="" coords="5,81,225,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="205,41,148,83,145,78,200,43"/>
+<area shape="rect" id="Node000003" href="$classmspass_1_1seismic_1_1_time_series_w_gaps.html" title="Scalar TimeSeries with explicit data&#45;gap tracking." alt="" coords="248,81,459,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="266,39,324,80,319,80,265,45"/>
+</map>
